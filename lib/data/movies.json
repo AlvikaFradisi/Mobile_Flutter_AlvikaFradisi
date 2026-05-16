@@ -1,0 +1,32 @@
+[
+  {
+    "title" : "Mangku Pocong",
+    "image" : "images/movie1.jpg",
+    "desc"  : "Ini adalah movie 1"
+  },
+  {
+    "title" : "Pamali",
+    "image" : "images/movie2.jpg",
+    "desc"  : "Ini adalah movie 2"
+  },
+  {
+    "title" : "Anak Kunti",
+    "image" : "images/movie3.jpg",
+    "desc"  : "Ini adalah movie 3"
+  },
+  {
+    "title" : "Mangkujiwo",
+    "image" : "images/movie4.jpg",
+    "desc"  : "Ini adalah movie 4"
+  },
+  {
+    "title" : "Waktu Maghrib",
+    "image" : "images/movie5.jpg",
+    "desc"  : "Ini adalah movie 5"
+  },
+  {
+    "title" : "Petaka Gunung Gede",
+    "image" : "images/movie6.jpg",
+    "desc"  : "Ini adalah movie 6"
+  }
+]
